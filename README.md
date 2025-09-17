@@ -1,0 +1,1 @@
+Again here I made a programming language with a repl and help command, program runs like every python program and uses.gothic files... It's not very complicated and has some a.i. Capabilities.. Enjoy! 
